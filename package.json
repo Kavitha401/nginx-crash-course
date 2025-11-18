@@ -4,7 +4,7 @@
     "description": "A Node.js application serving a static HTML file, used for load balancing with NGINX.",
     "main": "server.js",
     "scripts": {
-      "start": "node server.js"
+      "start": "node server.js",
       "build": "echo 'No build step required'"
     },
     "author": "Your Name",
